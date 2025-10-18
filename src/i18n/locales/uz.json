@@ -1,0 +1,202 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "products": "Mahsulotlar",
+    "about": "Biz haqimizda",
+    "login": "Kirish",
+    "logout": "Chiqish",
+    "admin": "Admin panel"
+  },
+  "hero": {
+    "title1": "Makoningizni o'zgartiring",
+    "subtitle1": "Nafislikni belgilaydigan premium mebellarni kashf eting",
+    "title2": "Qulaylik dizayn bilan uchrashuvi",
+    "subtitle2": "Uslub va funksionallikning mukammal uyg'unligini his eting",
+    "title3": "Hayot uchun yaratilgan",
+    "subtitle3": "Vaqt sinovidan o'tadigan sifatli mebel",
+    "cta": "Kolleksiyani ko'rish",
+    "previous": "Oldingi",
+    "next": "Keyingi"
+  },
+  "about": {
+    "title": "Makonlar yaratish, xotiralar yaratish",
+    "description": "LEBEM.UZ da biz mebelning oddiy funktsional buyumlardan ko'proq narsa ekanligiga ishonamiz - bu hayot rivojlanadigan muhitni yaratish haqida. Premium mebel ishlab chiqarishda o'n yildan ortiq tajriba bilan biz uyingizni uyga aylantirish uchun abadiy dizayn, ajoyib sifat va tengsiz qulaylikni birlashtiramiz.",
+    "cta": "Biz haqimizda ko'proq"
+  },
+  "whyChooseUs": {
+    "title": "Biz haqimizda",
+    "subtitle": "Sifat va sadoqat yaratadigan farqni his eting",
+    "warranty": {
+      "title": "Eng so'ngi modellar to'plami",
+      "description": "Bizda klassik modellardan boshlab eng so'ngi modellargacha topishingiz mumkin"
+    },
+    "quality": {
+      "title": "Narx va sifat kafolati",
+      "description": "Ba'zi mahsulotlarni o'zimiz ishlab chiqaramiz, ba'zilarini zavod narxida taklif qilamiz"
+    },
+    "design": {
+      "title": "98% mijozlar mamnunligi",
+      "description": "Bizdan mijozlarimiz odatda takror sotib olishadi va O'zbekistonning istalgan nuqtasiga yetkazamiz"
+    },
+    "delivery": {
+      "title": "19 yillik ishonch",
+      "description": "O'tgan vaqt davomida yetarlicha tajriba. Professional yondashuv bu hech qanday muammmo bo'lmasligi kafolati"
+    }
+  },
+  "categories": {
+    "title": "Mahsulotlar katalogi",
+    "subtitle": "Hohlasangiz joyingiz rasmini bizga yuboring, bizdagi dizaynerlar sizga tanlashda yordamlashishadi",
+    "viewCollection": "Kolleksiyani ko'rish"
+  },
+  "partners": {
+    "title": "Bizning hamkorlarimiz"
+  },
+  "products": {
+    "title": "Bizning kolleksiyamiz",
+    "subtitle": "Mukammallik bilan yaratilgan premium mebel buyumlarini kashf eting",
+    "search": "Mahsulotlarni qidirish",
+    "searchPlaceholder": "Qidirish...",
+    "categories": "Kategoriyalar",
+    "allProducts": "Barcha mahsulotlar",
+    "showing": "Ko'rsatilmoqda",
+    "product": "mahsulot",
+    "products": "mahsulotlar",
+    "noProducts": "Sizning mezonlaringizga mos mahsulotlar topilmadi.",
+    "loading": "Yuklanmoqda...",
+    "viewDetails": "Batafsil",
+    "contactAdmin": "Admin bilan bog'lanish",
+    "relatedProducts": "O'xshash mahsulotlar",
+    "description": "Tavsif",
+    "features": "Xususiyatlar",
+    "specifications": "Texnik xususiyatlar",
+    "contact": {
+      "callAdmin": "Adminga qo'ng'iroq qilish",
+      "messageTelegram": "Telegramda habar yuborish"
+    },
+    "feature_details": {
+      "quality": {
+        "title": "Premium sifat",
+        "description": "Eng yaxshi materiallar va diqqat bilan ishlab chiqarilgan"
+      },
+      "delivery": {
+        "title": "Tez yetkazib berish",
+        "description": "O'zbekiston bo'ylab tez va ishonchli yetkazib berish"
+      },
+      "warranty": {
+        "title": "Kafolat",
+        "description": "Sizning xotirjamligingiz uchun keng qamrovli kafolat"
+      }
+    }
+  },
+  "contact": {
+    "title": "Admin bilan bog'lanish",
+    "subtitle": "Ushbu mahsulot haqida savollaringiz bormi? Biz bilan bog'laning!",
+    "name": "Ismingiz",
+    "namePlaceholder": "Ismingizni kiriting",
+    "phone": "Telefon raqamingiz",
+    "phonePlaceholder": "Telefon raqamingizni kiriting",
+    "message": "Xabar",
+    "messagePlaceholder": "Xabaringizni yozing...",
+    "send": "Yuborish",
+    "sending": "Yuborilmoqda...",
+    "cancel": "Bekor qilish",
+    "success": "Xabaringiz muvaffaqiyatli yuborildi!",
+    "error": "Xatolik yuz berdi. Iltimos, qayta urinib ko'ring."
+  },
+  "aboutPage": {
+    "title": "Lebem.uz",
+    "subtitle": "Hamma ishongan sifat",
+    "storyTitle": "Bizning hikoyamiz",
+    "storyP1": "2010 yilda tashkil etilgan LEBEM.UZ oddiy tasavvur bilan boshlandi: abadiy dizaynni ajoyib sifat bilan birlashtirgan mebel yaratish. Kichik ustaxona sifatida boshlangan narsa O'zbekistonning eng ishonchli mebel brendlaridan biriga aylandi.",
+    "storyP2": "Bizning malakali hunarmandlar jamoamiz o'nlab yillik tajribani birlashtiradi, vaqt sinovidan o'tadigan buyumlarni yaratish uchun an'anaviy texnikani zamonaviy innovatsiyalar bilan birga ishlatadi.",
+    "storyP3": "Biz yaratgan har bir mebel hikoyani aytib beradi - sadoqat, hunarmandchilik va mukammallikka intilish haqida. Biz ajoyib mebel nafaqat chiroyli ko'rinishi kerak, balki sizning hayot tarzingizni ham yaxshilashi kerakligiga ishonamiz.",
+    "valuesTitle": "Bizning qadriyatlarimiz",
+    "valuesSubtitle": "Biz qilayotgan hamma narsani boshqaradigan tamoyillar",
+    "value1Title": "Mijoz otangdek ulug'",
+    "value2Title": "Halollik foydadan ustun",
+    "value3Title": "Yangiliklarga ochiqlik",
+    "value4Title": "Muddat — va’daning bir qismi",
+    "stat1": "Ishonch va tajriba",
+    "stat2": "Baxtli mijozlar",
+    "stat3": "Yangi dizaynlar",
+    "ctaTitle": "Buyurtma berish uchun",
+    "ctaSubtitle": "Kolleksiyamizni o'rganing va uyingiz uchun mukammal mebelni toping",
+    "ctaButton1": "Katalogni ko'rish",
+    "ctaButton2": "Biz bilan bog'lanish"
+  },
+  "login": {
+    "title": "Admin kirish",
+    "subtitle": "Admin paneliga kirish uchun tizimga kiring",
+    "username": "Foydalanuvchi nomi",
+    "usernamePlaceholder": "Foydalanuvchi nomingizni kiriting",
+    "password": "Parol",
+    "passwordPlaceholder": "Parolingizni kiriting",
+    "showPassword": "Parolni ko'rsatish",
+    "hidePassword": "Parolni yashirish",
+    "submit": "Kirish",
+    "submitting": "Kirilmoqda...",
+    "adminOnly": "Faqat admin kirishi",
+    "backToHome": "← Bosh sahifaga qaytish",
+    "success": "Kirish muvaffaqiyatli!",
+    "error": "Noto'g'ri foydalanuvchi nomi yoki parol"
+  },
+  "admin": {
+    "dashboard": "Boshqaruv paneli",
+    "welcome": "Admin panelingizga xush kelibsiz",
+    "categories": "Kategoriyalar",
+    "products": "Mahsulotlar",
+    "logout": "Chiqish",
+    "stats": {
+      "totalProducts": "Jami mahsulotlar",
+      "categories": "Kategoriyalar",
+      "totalRevenue": "Tez orada",
+      "customers": "Tez orada"
+    },
+    "quickActions": "Tezkor harakatlar",
+    "manageProducts": "Mahsulotlarni boshqarish",
+    "manageProductsDesc": "Katalogingizdan mahsulotlarni qo'shing, tahrirlang yoki olib tashlang",
+    "manageCategories": "Kategoriyalarni boshqarish",
+    "manageCategoriesDesc": "Mahsulotlaringizni kategoriyalarga ajrating",
+    "actions": {
+      "add": "Qo'shish",
+      "edit": "Tahrirlash",
+      "delete": "O'chirish",
+      "save": "Saqlash",
+      "cancel": "Bekor qilish",
+      "addNew": "Yangi qo'shish",
+      "search": "Qidirish..."
+    },
+    "category": {
+      "title": "Kategoriyalar",
+      "name": "Kategoriya nomi",
+      "addNew": "Yangi kategoriya qo'shish",
+      "edit": "Kategoriyani tahrirlash",
+      "deleteConfirm": "Ushbu kategoriyani o'chirishni xohlaysizmi?",
+      "noCategories": "Kategoriyalar topilmadi"
+    },
+    "product": {
+      "title": "Mahsulotlar",
+      "name": "Mahsulot nomi",
+      "description": "Tavsif",
+      "category": "Kategoriya",
+      "selectCategory": "Kategoriyani tanlang",
+      "images": "Rasmlar (URL, vergul bilan ajratilgan)",
+      "addNew": "Yangi mahsulot qo'shish",
+      "edit": "Mahsulotni tahrirlash",
+      "deleteConfirm": "Ushbu mahsulotni o'chirishni xohlaysizmi?",
+      "noProducts": "Mahsulotlar topilmadi"
+    }
+  },
+  "footer": {
+    "brand": "LEBEM.UZ",
+    "brandDesc": "Hamma ishongan sifat",
+    "quickLinks": "Tezkor havolalar",
+    "home": "Bosh sahifa",
+    "products": "Mahsulotlar",
+    "about": "Biz haqimizda",
+    "contact": "Aloqa",
+    "followUs": "Bizni kuzatib boring",
+    "stayConnected": "Biz bilan bog'lanib turing",
+    "rights": "Barcha huquqlar himoyalangan."
+  }
+}
